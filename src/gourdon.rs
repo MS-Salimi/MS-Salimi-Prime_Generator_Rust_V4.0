@@ -2222,7 +2222,7 @@ impl GourdonDRContext {
 pub fn pi_gourdon_dr(x: u128, mut timings: Option<&mut StageTimings>, quiet: bool) -> u128 {
     let t_all0 = Instant::now();
     if let Some(ref mut st) = timings {
-        *st = StageTimings::default();
+        **st = StageTimings::default();
     }
     if x < 2 {
         return 0;
@@ -2259,7 +2259,7 @@ pub fn pi_gourdon_dr(x: u128, mut timings: Option<&mut StageTimings>, quiet: boo
 pub fn h_fast(n: u128, mut timings: Option<&mut StageTimings>, quiet: bool) -> Result<u128, String> {
     let t_all0 = Instant::now();
     if let Some(ref mut st) = timings {
-        *st = StageTimings::default();
+        **st = StageTimings::default();
     }
     if n < 1 {
         return Err("Input n must be a positive integer (n >= 1).".to_string());
