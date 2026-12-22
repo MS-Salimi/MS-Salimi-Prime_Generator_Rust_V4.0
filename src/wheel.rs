@@ -422,7 +422,10 @@ impl CacheConfig {
     fn detect() -> Self {
         let mut l1d_bytes: usize = 32_768;
         let mut l2_bytes: usize = 262_144;
+        #[cfg(target_os = "linux")]
         let mut detected = false;
+        #[cfg(not(target_os = "linux"))]
+        let detected = false;
 
         #[cfg(target_os = "linux")]
         {
