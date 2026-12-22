@@ -1,4 +1,19 @@
 # Prime Generator (`H_Fast` v4.0.0 — Native Rust Portable Edition)
+<p align="left">
+  <a href="https://github.com/MS-Salimi/MS-Salimi-Prime_Generator_Rust_V4.0/releases/latest/download/Prime_Generator.exe">
+    <img src="https://img.shields.io/badge/Download-Prime__Generator.exe-166534?style=for-the-badge&logo=windows&logoColor=white" alt="Download Prime_Generator.exe">
+  </a>
+  <a href="https://github.com/MS-Salimi/MS-Salimi-Prime_Generator_Rust_V4.0/releases/latest">
+    <img src="https://img.shields.io/github/v/release/MS-Salimi/MS-Salimi-Prime_Generator_Rust_V4.0?style=for-the-badge&logo=github&label=Latest%20Release&color=1B365D" alt="Latest Release">
+  </a>
+  <a href="https://github.com/MS-Salimi/MS-Salimi-Prime_Generator_Rust_V4.0/releases">
+    <img src="https://img.shields.io/github/downloads/MS-Salimi/MS-Salimi-Prime_Generator_Rust_V4.0/total?style=for-the-badge&label=Downloads&color=2B7A78" alt="Total Downloads">
+  </a>
+  <img src="https://img.shields.io/badge/Platform-Windows%20x64%20Portable-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows x64 Portable">
+</p>
+
+> **Quick Download (Windows 64-bit, Zero-DLL):** Click [**Download Prime_Generator.exe**](https://github.com/MS-Salimi/MS-Salimi-Prime_Generator_Rust_V4.0/releases/latest/download/Prime_Generator.exe) to get the latest portable executable directly, or visit the [**Releases page**](https://github.com/MS-Salimi/MS-Salimi-Prime_Generator_Rust_V4.0/releases/latest) for the `.zip` bundle and `SHA256SUMS.txt`.
+
 
 > **Developer:** `MS_Salimi` | **Version:** `4.0.0` | **Build Date:** `2026-12-22`  
 > **Architecture:** 128-Bit Pure-Integer $O(x^{1/3}\log^2 x)$ Gourdon / Deleglise–Rivat Engine with **Runtime AVX-512 / AVX2 / Scalar SIMD Dispatch** & **Rayon Multithreading**
