@@ -1,0 +1,7 @@
+/target
+**/*.rs.bk
+*.pdb
+primes_*.csv
+primes_*.txt
+primes_*.bin
+h_fast_benchmark.csv
