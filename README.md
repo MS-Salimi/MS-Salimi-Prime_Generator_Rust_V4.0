@@ -14,6 +14,22 @@
 
 > **Quick Download (Windows 64-bit, Zero-DLL):** Click [**Download Prime_Generator.exe**](https://github.com/MS-Salimi/MS-Salimi-Prime_Generator_Rust_V4.0/releases/latest/download/Prime_Generator.exe) to get the latest portable executable directly, or visit the [**Releases page**](https://github.com/MS-Salimi/MS-Salimi-Prime_Generator_Rust_V4.0/releases/latest) for the `.zip` bundle and `SHA256SUMS.txt`.
 
+### Windows SmartScreen Notice & Integrity Verification
+
+Because `Prime_Generator.exe` is an open-source release and is not signed with a commercial code-signing certificate, Windows Defender SmartScreen may display a **"Windows protected your PC"** prompt on first launch.
+
+All official binaries are built transparently and automatically from this repository's source code via **GitHub Actions**. To run the application:
+
+1. Click **More info** in the SmartScreen dialog, then click **Run anyway**.
+2. *(Optional)* To prevent the prompt in future runs, right-click `Prime_Generator.exe` → **Properties** → check **Unblock** → **Apply**.
+
+#### Verify SHA-256 Checksum
+
+Before running the executable, you can verify that your download matches the official hash published in `SHA256SUMS.txt` using PowerShell:
+
+```powershell
+Get-FileHash .\Prime_Generator.exe -Algorithm SHA256
+Get-Content .\SHA256SUMS.txt
 
 > **Developer:** `MS_Salimi` | **Version:** `4.0.0` | **Build Date:** `2026-12-22`  
 > **Architecture:** 128-Bit Pure-Integer $O(x^{1/3}\log^2 x)$ Gourdon / Deleglise–Rivat Engine with **Runtime AVX-512 / AVX2 / Scalar SIMD Dispatch** & **Rayon Multithreading**
